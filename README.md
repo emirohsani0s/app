@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="sukot-hero.svg" width="100%" alt="Sukot">
+<img src="sukot-hero.svg" width="100%" alt="Mashti">
 
 <br>
 
-<img src="sukot-typing.svg" width="100%" alt="سوکوت">
+<img src="sukot-typing.svg" width="100%" alt="مشتی">
 
 <p>
-<a href="https://t.me/SUKOT1344"><img src="https://img.shields.io/badge/Telegram-@SUKOT1344-2AABEE?style=for-the-badge&logo=telegram&logoColor=white&labelColor=070b16" alt="Telegram"></a>
+<a href="https://t.me/MashtiNetwork"><img src="https://img.shields.io/badge/Telegram-@MashtiNetwork-2AABEE?style=for-the-badge&logo=telegram&logoColor=white&labelColor=070b16" alt="Telegram"></a>
 <a href="https://github.com/PasarGuard/panel"><img src="https://img.shields.io/badge/Based_on-PasarGuard-67e8f9?style=for-the-badge&labelColor=070b16" alt="PasarGuard"></a>
 <a href="https://railway.com"><img src="https://img.shields.io/badge/Deploy-Railway-ffffff?style=for-the-badge&logo=railway&logoColor=white&labelColor=070b16&color=0c1530" alt="Railway"></a>
 <img src="https://img.shields.io/badge/Core-Xray-67e8f9?style=for-the-badge&labelColor=070b16" alt="Xray">
@@ -24,12 +24,12 @@
 
 ### پنل پاسارگارد، روی Railway، بدون یک خط ترمینال
 
-**سوکوت | 𝐒𝐮𝐩𝐞𝐫 𝐒𝐮𝐤𝐨𝐭** فقط یک پنل نیست. یک سرویس کامله که خودش نصب میشه، خودش تنظیم میشه، خودش مراقب خودشه<br>
+**مشتی | 𝐒𝐮𝐩𝐞𝐫 𝐒𝐮𝐤𝐨𝐭** فقط یک پنل نیست. یک سرویس کامله که خودش نصب میشه، خودش تنظیم میشه، خودش مراقب خودشه<br>
 و وقتی چیزی خراب بشه، قبل از اینکه کسی بفهمه، خودش درستش می‌کنه.
 
 <br>
 
-[**شروع نصب**](#install) &nbsp;·&nbsp; [**ویژگی‌ها**](#features) &nbsp;·&nbsp; [**کانفیگ‌ها**](#configs) &nbsp;·&nbsp; [**ربات‌های نگهبان**](#guard) &nbsp;·&nbsp; [**سؤال‌ها**](#faq) &nbsp;·&nbsp; [**کانال تلگرام**](https://t.me/SUKOT1344)
+[**شروع نصب**](#install) &nbsp;·&nbsp; [**ویژگی‌ها**](#features) &nbsp;·&nbsp; [**کانفیگ‌ها**](#configs) &nbsp;·&nbsp; [**ربات‌های نگهبان**](#guard) &nbsp;·&nbsp; [**سؤال‌ها**](#faq) &nbsp;·&nbsp; [**کانال تلگرام**](https://t.me/MashtiNetwork)
 
 </div>
 
@@ -47,7 +47,7 @@
 
 </div>
 
-<img src="sukot-showcase.webp" width="100%" alt="پنل، صفحه‌ی آماده شدن و صفحه‌ی اشتراک سوکوت">
+<img src="sukot-showcase.webp" width="100%" alt="پنل، صفحه‌ی آماده شدن و صفحه‌ی اشتراک مشتی">
 
 <table>
 <tr>
@@ -61,9 +61,9 @@
 
 <a name="why"></a>
 
-## چرا سوکوت؟
+## چرا مشتی؟
 
-> بقیه یک پنل بهت میدن و میگن «بقیه‌ش با خودت». سوکوت از لحظه‌ی دیپلوی تا روزی که هزار کاربر داری، کنارته.
+> بقیه یک پنل بهت میدن و میگن «بقیه‌ش با خودت». مشتی از لحظه‌ی دیپلوی تا روزی که هزار کاربر داری، کنارته.
 
 <table>
 <tr>
@@ -112,9 +112,9 @@
 
 <br>
 
-### سوکوت در برابر نصب معمولی
+### مشتی در برابر نصب معمولی
 
-| | نصب معمولی | **سوکوت** |
+| | نصب معمولی | **مشتی** |
 | :-- | :--: | :--: |
 | نیاز به سرور و ترمینال | دارد | **ندارد** |
 | زمان راه‌اندازی | چند ساعت | **حدود ۵ دقیقه** |
@@ -134,7 +134,7 @@
 
 <img src="sukot-boot.svg" width="100%" alt="مراحل راه‌اندازی خودکار">
 
-همین که Railway دیپلوی رو شروع کنه، سوکوت خودش همه‌ی مراحل رو پشت سر هم انجام میده. تو فقط دامنه رو باز می‌کنی و درصد پیشرفت رو می‌بینی. وقتی به ۱۰۰ رسید، خودش می‌برتت داخل پنل.
+همین که Railway دیپلوی رو شروع کنه، مشتی خودش همه‌ی مراحل رو پشت سر هم انجام میده. تو فقط دامنه رو باز می‌کنی و درصد پیشرفت رو می‌بینی. وقتی به ۱۰۰ رسید، خودش می‌برتت داخل پنل.
 
 <img src="sukot-line.svg" width="100%" alt="">
 
@@ -171,7 +171,7 @@
 
 <br>
 
-- ساخت خودکار **هسته‌ی Sukot-Core** و **نود داخلی**
+- ساخت خودکار **هسته‌ی Mashti-Core** و **نود داخلی**
 - **۵ کانفیگ اصلی** و **۳ کانفیگ Shield** روی دامنه‌ی Railway، پورت 443 و TLS
 - **۳ گروه** و قالب‌های آماده‌ی کاربر از ۱۰ تا ۲۰۰ گیگ و نامحدود
 - تنظیم خودکار **لینک اشتراک** و عنوان پروفایل
@@ -201,11 +201,11 @@
 <br>
 
 - همون پنل پاسارگارد با **تم، رنگ‌ها و زبان‌های خودش**
-- **۷ رنگ‌بندی آماده:** با دکمه‌ی شناور پایین صفحه، پنل و صفحه‌ی ورود در یک کلیک عوض میشه (آبی یخی سوکوت، زمرد، بنفش کهکشانی، رز، غروب طلایی، اقیانوس) و انتخابت ذخیره می‌مونه
+- **۷ رنگ‌بندی آماده:** با دکمه‌ی شناور پایین صفحه، پنل و صفحه‌ی ورود در یک کلیک عوض میشه (آبی یخی مشتی، زمرد، بنفش کهکشانی، رز، غروب طلایی، اقیانوس) و انتخابت ذخیره می‌مونه
 - منوی ساده‌شده با فقط بخش‌های لازم
 - **تغییر رمز** با چک‌لیست زنده، سنجش قدرت رمز و ساخت رمز قوی
 - **آی‌پی‌های تمیز هوشمند**: تست واقعی کانفیگ، تشخیص خودکار کشور و اعمال روی کانفیگ‌ها
-- **۵۰ آی‌پی برتر سوکوت** با یک کلیک: ۲۰ آی‌پی لبه‌ی Railway (مخصوص همین پنل) + ۳۰ آی‌پی سریع لبه‌ی کلودفلر — همه با دست‌دادن واقعی TLS تست شدن و پنل موقع اعمال، هرکدوم رو دوباره زنده چک می‌کنه
+- **۵۰ آی‌پی برتر مشتی** با یک کلیک: ۲۰ آی‌پی لبه‌ی Railway (مخصوص همین پنل) + ۳۰ آی‌پی سریع لبه‌ی کلودفلر — همه با دست‌دادن واقعی TLS تست شدن و پنل موقع اعمال، هرکدوم رو دوباره زنده چک می‌کنه
 - **افزودن گروهی آی‌پی:** چند صد آی‌پی رو یک‌جا بنویس یا از کلیپ‌بورد بچسبون یا فایل بده؛ شمارنده‌ی زنده، نمایش سریع‌ترین‌ها حین تست و لیست آی‌پی‌های ردشده با دلیل
 - لینک‌های کانال تلگرامِ خود پاسارگارد هم داخل پنل به **کانال شما** تبدیل میشه
 - هر دو گزینه فقط برای مالک، درست بالای «تغییر رمز» و زیر «تنظیمات»، بدون پرش و کاملاً هم‌شکل خود پنل — و دکمه‌ی شناور **آی‌پی‌ها** پایین صفحه (کنار دکمه‌ی رنگ‌بندی) روی گوشی و کامپیوتر
@@ -219,7 +219,7 @@
 
 <br>
 
-- طراحی **Sukot Orbit**: کره‌ی نقطه‌ای سه‌بعدی، دکمه‌ی پرتاب و افکت سفر با سرعت نور
+- طراحی **Mashti Orbit**: کره‌ی نقطه‌ای سه‌بعدی، دکمه‌ی پرتاب و افکت سفر با سرعت نور
 - **تشخیص خودکار** گوشی و کامپیوتر، با چیدمان جدا برای هر کدوم
 - حجم باقی‌مانده و شمارش معکوس زنده‌ی انقضا
 - **اتصال با یک لمس** به اپ‌ها و لینک دانلود برای اندروید، آیفون و کامپیوتر
@@ -236,16 +236,16 @@
 
 | نام | پروتکل | انتقال | اثرانگشت | گروه |
 | :-- | :-- | :-- | :-- | :-- |
-| **Pro** | VLESS | WebSocket | Chrome | Sukot Royal |
-| **Flash** | VLESS | WebSocket | Firefox | Sukot Prime |
-| **Fire** | Trojan | WebSocket | Safari | Sukot Prime |
-| **Diamond** | VMess | WebSocket | Edge | Sukot Prime |
-| **Night** | VLESS | HTTPUpgrade | iOS | Sukot Prime |
-| **Pro Shield** | VLESS | WebSocket + فرگمنت | Chrome | Sukot Royal |
-| **Shield** | VLESS | WebSocket + فرگمنت | Chrome | Sukot Prime |
-| **Shield Night** | VLESS | HTTPUpgrade + فرگمنت | Chrome | Sukot Prime |
+| **Pro** | VLESS | WebSocket | Chrome | Mashti Royal |
+| **Flash** | VLESS | WebSocket | Firefox | Mashti Prime |
+| **Fire** | Trojan | WebSocket | Safari | Mashti Prime |
+| **Diamond** | VMess | WebSocket | Edge | Mashti Prime |
+| **Night** | VLESS | HTTPUpgrade | iOS | Mashti Prime |
+| **Pro Shield** | VLESS | WebSocket + فرگمنت | Chrome | Mashti Royal |
+| **Shield** | VLESS | WebSocket + فرگمنت | Chrome | Mashti Prime |
+| **Shield Night** | VLESS | HTTPUpgrade + فرگمنت | Chrome | Mashti Prime |
 
-> همه روی پورت 443 با TLS، مسیر تصادفی برای هر نصب و early data برای یک رفت‌وبرگشت کمتر. گروه **Sukot Phantom** همون کانفیگ‌ها با آی‌پی تمیزه و وقتی لیست آی‌پی ذخیره بشه، خودش ساخته میشه.
+> همه روی پورت 443 با TLS، مسیر تصادفی برای هر نصب و early data برای یک رفت‌وبرگشت کمتر. گروه **Mashti Phantom** همون کانفیگ‌ها با آی‌پی تمیزه و وقتی لیست آی‌پی ذخیره بشه، خودش ساخته میشه.
 
 **اپ‌های سازگار:** v2rayNG · v2rayN · Hiddify · V2Box · Streisand · NekoBox · Happ · Clash Meta · sing-box
 
@@ -347,7 +347,7 @@
 | متغیر | پیش‌فرض | توضیح |
 | :-- | :-- | :-- |
 | `PUBLIC_DOMAIN` | دامنه‌ی Railway | اگه دامنه‌ی شخصی داری |
-| `CONFIG_TITLE` | `سوکوت \| 𝐒𝐮𝐩𝐞𝐫 𝐒𝐮𝐤𝐨𝐭` | متنی که کنار اسم کانفیگ‌ها میاد |
+| `CONFIG_TITLE` | `مشتی \| 𝐒𝐮𝐩𝐞𝐫 𝐒𝐮𝐤𝐨𝐭` | متنی که کنار اسم کانفیگ‌ها میاد |
 | `DEMO_RESELLER` | `on` | برای نساختن نماینده‌ی نمونه بذار `off` |
 | `JINX_MODE` | `panel` | برای سرویس لوکیشن بذار `node` |
 | `JINX_CODE` | خالی | کد اتصال لوکیشن |
@@ -375,7 +375,7 @@
 | `jinx-home.html` · `jinx-wait.html` | صفحه‌ی آماده شدن و جایگزین خطای 502 |
 | `sub.html` | صفحه‌ی اشتراک کاربرها |
 | `healthcheck.sh` | بررسی سلامت سرویس |
-| `sukot-*.svg` · `sukot-showcase.webp` · `logo.svg` | تصاویر همین صفحه و لوگو |
+| `Mashti-*.svg` · `sukot-showcase.webp` · `logo.svg` | تصاویر همین صفحه و لوگو |
 
 </details>
 
@@ -400,7 +400,7 @@
 <details>
 <summary><b>روی یک اپراتور کانفیگ جواب نمیده؟</b></summary>
 <br>
-کانفیگ‌های <b>Shield</b> رو امتحان کن. اگه هنوز جواب نداد، از بخش «آی‌پی‌ها» آی‌پی تمیز اضافه کن و گروه Sukot Phantom رو به کاربر بده.
+کانفیگ‌های <b>Shield</b> رو امتحان کن. اگه هنوز جواب نداد، از بخش «آی‌پی‌ها» آی‌پی تمیز اضافه کن و گروه Mashti Phantom رو به کاربر بده.
 </details>
 
 <details>
@@ -419,17 +419,17 @@
 
 <a name="channel"></a>
 
-<a href="https://t.me/SUKOT1344"><img src="sukot-channel.svg" width="100%" alt="کانال تلگرام Sukot"></a>
+<a href="https://t.me/MashtiNetwork"><img src="sukot-channel.svg" width="100%" alt="کانال تلگرام Mashti"></a>
 
 <div align="center">
 
 آپدیت‌ها، سرورهای جدید و آموزش‌ها، همیشه اول توی کانال
 
-<a href="https://t.me/SUKOT1344"><img src="https://img.shields.io/badge/عضویت_در_کانال-SUKOT1344-2AABEE?style=for-the-badge&logo=telegram&logoColor=white&labelColor=070b16" alt="عضویت در کانال"></a>
+<a href="https://t.me/MashtiNetwork"><img src="https://img.shields.io/badge/عضویت_در_کانال-MashtiNetwork-2AABEE?style=for-the-badge&logo=telegram&logoColor=white&labelColor=070b16" alt="عضویت در کانال"></a>
 
 <br><br>
 
-اگه سوکوت به کارت اومد، با یک **Star** حمایتش کن.
+اگه مشتی به کارت اومد، با یک **Star** حمایتش کن.
 
 <br>
 
@@ -437,9 +437,9 @@
 
 <br>
 
-<img src="logo.svg" width="56" alt="Sukot">
+<img src="logo.svg" width="56" alt="Mashti">
 
-<sub>سوکوت | 𝐒𝐮𝐩𝐞𝐫 𝐒𝐮𝐤𝐨𝐭 &nbsp;·&nbsp; برای اینترنت آزاد</sub>
+<sub>مشتی | 𝐒𝐮𝐩𝐞𝐫 𝐒𝐮𝐤𝐨𝐭 &nbsp;·&nbsp; برای اینترنت آزاد</sub>
 
 </div>
 
